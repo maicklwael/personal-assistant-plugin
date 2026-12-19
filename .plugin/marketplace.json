@@ -1,0 +1,11 @@
+{
+  "name": "personal-assistant-marketplace",
+  "owner": { "name": "maicklwael" },
+  "plugins": [
+    {
+      "name": "personal-assistant",
+      "source": "./",
+      "description": "مساعد شخصي يخطط ويفوض ولا ينفذ كود"
+    }
+  ]
+}
