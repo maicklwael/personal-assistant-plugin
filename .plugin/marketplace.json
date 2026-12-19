@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "personal-assistant",
-      "source": "./",
+      "source": "./plugins/personal-assistant",
       "description": "مساعد شخصي يخطط ويفوض ولا ينفذ كود"
     }
   ]
